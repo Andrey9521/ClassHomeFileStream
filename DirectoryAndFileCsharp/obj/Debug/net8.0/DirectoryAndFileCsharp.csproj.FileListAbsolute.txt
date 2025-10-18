@@ -1,0 +1,14 @@
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\bin\Debug\net8.0\DirectoryAndFileCsharp.exe
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\bin\Debug\net8.0\DirectoryAndFileCsharp.deps.json
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\bin\Debug\net8.0\DirectoryAndFileCsharp.runtimeconfig.json
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\bin\Debug\net8.0\DirectoryAndFileCsharp.dll
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\bin\Debug\net8.0\DirectoryAndFileCsharp.pdb
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\DirectoryAndFileCsharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\DirectoryAndFileCsharp.AssemblyInfoInputs.cache
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\DirectoryAndFileCsharp.AssemblyInfo.cs
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\DirectoryAndFileCsharp.csproj.CoreCompileInputs.cache
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\DirectoryAndFileCsharp.dll
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\refint\DirectoryAndFileCsharp.dll
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\DirectoryAndFileCsharp.pdb
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\DirectoryAndFileCsharp.genruntimeconfig.cache
+D:\Save program IT\C#\DirectoryAndFileCsharp\DirectoryAndFileCsharp\obj\Debug\net8.0\ref\DirectoryAndFileCsharp.dll
